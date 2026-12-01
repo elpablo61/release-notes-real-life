@@ -73,6 +73,7 @@ Pairwise: 15 pasang × 2 posisi × 2 juri (Gemini Hydrogen + DeepSeek v4.1-flash
 - main.ts (node22, root): menulis SATU baris pemenang ke `$MAKEFUN_OUTPUT_DIR/entry.txt`; TIDAK PERNAH rmSync output dir; ada guard 1–160 karakter (exit 1 kalau tidak valid). Ditulis lalu DIEDIT genuine (tambah guard + log byte).
 - README.md: 4 badge LINKED (slug-only + rank/entries/reward, handle elpablo61) + teks entri pemenang.
 - LICENSE: dari init, baris `SPDX-License-Identifier: MIT` ✓. .gitignore + package.json ✓.
-- Verifikasi run lokal: (diisi setelah test run)
-- GitHub repo: `elpablo61/release-notes-real-life` — commit SHA: (diisi setelah push)
-- `gh repo edit --homepage https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040 --add-topic makefun`: (diisi setelah push)
+- Verifikasi run lokal: `MAKEFUN_OUTPUT_DIR=/tmp/rnrl-out node main.ts` (Node v24.22.1 lokal; grader Node 22.23.4 — main.ts hanya pakai node:fs/node:path) → entry.txt = `v2.2.0 — Fixed: 3 a.m. wake-up still open after 214 nights. Marked "works as intended" and closed.` + trailing newline; 98 karakter / 100 byte (101 byte incl. newline) — GATE OK (1–160). Bukan lelucon generik: bahasa bug-tracker asli + angka 214 malam.
+- GitHub repo: `elpablo61/release-notes-real-life` — commit SHA: `be3d363` ("Release Notes From Real Life: v2.2.0 3 a.m. wake-up changelog entry"), push ke `main` ✓. Riwayat: 0fff32f (anchor init) → 38ead40 (LICENSE) → be3d363 (entri). Repo GitHub dibuat setelah opens_at (1 Des ~23:5x WIB).
+- `gh repo edit --homepage https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040 --add-topic makefun`: terverifikasi via `gh repo view` → homepage ✓, topics ["makefun"] ✓.
+- Catatan: `gh repo create` TIDAK set remote origin (sesuai skill) — remote HTTPS ditambah manual. Commit follow-up WORKLOG ini: (SHA di bawah, setelah push kedua).
