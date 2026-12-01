@@ -1,0 +1,1 @@
+{"description":"One brutally honest changelog line for an everyday habit — make.fun entry","license":"MIT","name":"release-notes-real-life","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
